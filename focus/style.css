@@ -258,9 +258,7 @@ p {
 .instagram-qr-window img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: center 47%;
-    transform: scale(1.65);
+    object-fit: contain;
 }
 
 .instagram-qr figcaption strong,
